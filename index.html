@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#7FD1B9">
+  <title>Pide tu Kit Verano Protegido | Botica Santa Rosa</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner"><span class="brand-mark" aria-hidden="true">✿</span><h1>Botica Santa Rosa</h1></div>
+  </header>
+
+  <main class="page-shell">
+    <section class="intro" aria-labelledby="page-title">
+      <p class="eyebrow">Temporada de verano</p>
+      <h2 id="page-title">Pide tu Kit Verano Protegido</h2>
+      <p>Un kit ya armado para que lo pidas fácil y rápido.</p>
+    </section>
+
+    <section class="kit-card" aria-labelledby="kit-title">
+      <div class="kit-heading">
+        <div><p class="eyebrow">Listo para llevar</p><h3 id="kit-title">Kit Verano Protegido</h3></div>
+        <p class="kit-price" id="kit-price">S/ 79.90</p>
+      </div>
+      <ul class="kit-list" id="kit-contents"></ul>
+      <p class="saving" id="saving-copy"></p>
+    </section>
+
+    <section class="order-card" aria-labelledby="order-title">
+      <h3 id="order-title">Arma tu pedido</h3>
+      <div class="field-group">
+        <label for="quantity">¿Cuántos kits?</label>
+        <select id="quantity" name="quantity"></select>
+      </div>
+      <fieldset class="delivery-options">
+        <legend>¿Cómo deseas recibirlo?</legend>
+        <label class="choice"><input type="radio" name="delivery" value="pickup" checked><span>Recojo en tienda</span></label>
+        <label class="choice"><input type="radio" name="delivery" value="delivery"><span>Delivery</span></label>
+      </fieldset>
+      <div class="field-group district-group" id="district-group" hidden>
+        <label for="district">Elige tu distrito</label>
+        <select id="district" name="district"></select>
+      </div>
+      <button class="button button-secondary" id="view-order" type="button">Ver mi pedido</button>
+
+      <section class="summary" id="summary" aria-live="polite" hidden>
+        <h4>Resumen de tu pedido</h4>
+        <dl>
+          <div><dt>Cantidad</dt><dd id="summary-quantity"></dd></div>
+          <div><dt>Subtotal</dt><dd id="summary-subtotal"></dd></div>
+          <div><dt>Envío</dt><dd id="summary-shipping"></dd></div>
+          <div class="total-row"><dt>Total</dt><dd id="summary-total"></dd></div>
+        </dl>
+        <button class="button button-whatsapp" id="whatsapp-order" type="button">Pedir por WhatsApp</button>
+        <p class="reference-note">El total es referencial y se confirma al coordinar tu pedido.</p>
+      </section>
+    </section>
+
+    <aside class="health-notice">Precios referenciales. Consulta con nuestro químico farmacéutico. Esta página no reemplaza una consulta médica.</aside>
+  </main>
+  <footer>Botica Santa Rosa · Lima</footer>
+</body>
+</html>
